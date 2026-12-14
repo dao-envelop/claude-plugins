@@ -1,0 +1,46 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "envelop",
+  "description": "Envelop plugins for Claude: unisafe — Uniswap v4 LP managers owned by an NFT. A read-only insight plugin, and the full operator plugin with the envelop-mcp-lp skill and the local MCP server that signs.",
+  "owner": {
+    "name": "Envelop",
+    "email": "tech@niftsy.io",
+    "url": "https://envelop.is"
+  },
+  "plugins": [
+    {
+      "name": "unisafe-insight",
+      "description": "Read-only data on Envelop unisafe Uniswap v4 LP managers: which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
+      "author": {
+        "name": "Envelop",
+        "url": "https://envelop.is"
+      },
+      "homepage": "https://unisafe.envelop.is/agents",
+      "repository": "https://github.com/dao-envelop/unisafe-plugin",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": ["uniswap", "uniswap-v4", "liquidity", "defi", "stablecoin", "mcp", "read-only"],
+      "source": {
+        "source": "github",
+        "repo": "dao-envelop/unisafe-plugin"
+      }
+    },
+    {
+      "name": "unisafe",
+      "description": "Operate Envelop unisafe Uniswap v4 LP managers from your agent: the envelop-mcp-lp skill, the hosted server (history, operators, pool ranking, move suggestions, Think Tank, the cloud executor) and the local MCP operator server that signs (allocate, recenter, move liquidity, claim fees, reinvest). The operator can never withdraw funds.",
+      "author": {
+        "name": "Envelop",
+        "url": "https://envelop.is"
+      },
+      "homepage": "https://unisafe.envelop.is",
+      "category": "productivity",
+      "keywords": ["uniswap", "uniswap-v4", "liquidity", "defi", "stablecoin", "mcp"],
+      "source": {
+        "source": "git-subdir",
+        "url": "https://gitlab.com/envelop/protocol-v2/stablelp-ui.git",
+        "path": "mcp/plugin",
+        "ref": "master"
+      }
+    }
+  ]
+}
