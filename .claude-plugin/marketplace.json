@@ -1,46 +1,67 @@
 {
   "$schema": "https://code.claude.com/schemas/marketplace.json",
   "name": "envelop",
-  "description": "Envelop plugins for Claude: unisafe — Uniswap v4 LP managers owned by an NFT. A read-only insight plugin, and the full operator plugin with the envelop-mcp-lp skill and the local MCP server that signs.",
+  "description": "Depilot (formerly unisafe by Envelop) plugins for Claude: Uniswap v4 LP managers owned by an NFT. A read-only insight plugin, and the full operator plugin with the skill and the local MCP server that signs. Also at https://depilot.work/.claude-plugin/marketplace.json (marketplace `depilot`).",
   "owner": {
-    "name": "Envelop",
-    "email": "tech@niftsy.io",
-    "url": "https://envelop.is"
+    "name": "iber.dev",
+    "email": "hello@depilot.work",
+    "url": "https://iber.dev"
   },
   "plugins": [
     {
       "name": "unisafe-insight",
-      "description": "Read-only data on Envelop unisafe Uniswap v4 LP managers: which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
+      "displayName": "Depilot Insight",
+      "description": "Read-only data on Depilot Uniswap v4 LP managers: which managers a wallet owns, their operators, position history and collected fees, and Think Tank strategies. No keys, no transactions, no payments.",
       "author": {
-        "name": "Envelop",
-        "url": "https://envelop.is"
+        "name": "iber.dev",
+        "url": "https://iber.dev"
       },
-      "homepage": "https://unisafe.envelop.is/agents",
+      "homepage": "https://depilot.work/agents",
       "repository": "https://github.com/dao-envelop/unisafe-plugin",
       "license": "MIT",
       "category": "productivity",
-      "keywords": ["uniswap", "uniswap-v4", "liquidity", "defi", "stablecoin", "mcp", "read-only"],
+      "keywords": [
+        "uniswap",
+        "uniswap-v4",
+        "liquidity",
+        "defi",
+        "stablecoin",
+        "mcp",
+        "read-only"
+      ],
       "source": {
         "source": "github",
         "repo": "dao-envelop/unisafe-plugin"
       }
     },
     {
-      "name": "unisafe",
-      "description": "Operate Envelop unisafe Uniswap v4 LP managers from your agent: the envelop-mcp-lp skill, the hosted server (history, operators, pool ranking, move suggestions, Think Tank, the cloud executor) and the local MCP operator server that signs (allocate, recenter, move liquidity, claim fees, reinvest). The operator can never withdraw funds.",
+      "name": "depilot",
+      "displayName": "Depilot",
+      "description": "Operate Depilot Uniswap v4 LP managers from your agent (formerly unisafe): the skill, the hosted server (history, operators, pool ranking, move suggestions, Think Tank, the cloud executor) and the local MCP operator server that signs (allocate, recenter, move liquidity, claim fees, reinvest). The operator can never withdraw funds.",
       "author": {
-        "name": "Envelop",
-        "url": "https://envelop.is"
+        "name": "iber.dev",
+        "url": "https://iber.dev"
       },
-      "homepage": "https://unisafe.envelop.is",
+      "homepage": "https://depilot.work",
       "category": "productivity",
-      "keywords": ["uniswap", "uniswap-v4", "liquidity", "defi", "stablecoin", "mcp"],
+      "keywords": [
+        "uniswap",
+        "uniswap-v4",
+        "liquidity",
+        "defi",
+        "stablecoin",
+        "mcp",
+        "depilot"
+      ],
       "source": {
         "source": "git-subdir",
-        "url": "https://gitlab.com/envelop/protocol-v2/stablelp-ui.git",
+        "url": "https://github.com/depilot-work/depilot.git",
         "path": "mcp/plugin",
         "ref": "master"
       }
     }
-  ]
+  ],
+  "renames": {
+    "unisafe": "depilot"
+  }
 }
